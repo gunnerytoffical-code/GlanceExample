@@ -95,7 +95,11 @@ class StockAppWidget : GlanceAppWidget() {
     @Composable
     fun GlanceContent() {
         val stateCount by PriceDataRepo.currentPrice.collectAsState()
+        Small(stateCount)
+    }
 
+    @Composable
+    private fun Small(stateCount: Float) {
         Column(
             modifier = GlanceModifier
                 .fillMaxSize()
